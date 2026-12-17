@@ -1,0 +1,55 @@
+{
+  "experiment": "exp3_kev_capture_rate",
+  "total_kevs": 18,
+  "cutoffs": [
+    {
+      "top_n": 10,
+      "cvss_kevs_captured": 4,
+      "cvss_kev_capture_pct": 22.22,
+      "exposure_kevs_captured": 10,
+      "exposure_kev_capture_pct": 55.56
+    },
+    {
+      "top_n": 18,
+      "cvss_kevs_captured": 4,
+      "cvss_kev_capture_pct": 22.22,
+      "exposure_kevs_captured": 18,
+      "exposure_kev_capture_pct": 100.0
+    },
+    {
+      "top_n": 25,
+      "cvss_kevs_captured": 4,
+      "cvss_kev_capture_pct": 22.22,
+      "exposure_kevs_captured": 18,
+      "exposure_kev_capture_pct": 100.0
+    },
+    {
+      "top_n": 30,
+      "cvss_kevs_captured": 4,
+      "cvss_kev_capture_pct": 22.22,
+      "exposure_kevs_captured": 18,
+      "exposure_kev_capture_pct": 100.0
+    },
+    {
+      "top_n": 45,
+      "cvss_kevs_captured": 14,
+      "cvss_kev_capture_pct": 77.78,
+      "exposure_kevs_captured": 18,
+      "exposure_kev_capture_pct": 100.0
+    },
+    {
+      "top_n": 60,
+      "cvss_kevs_captured": 14,
+      "cvss_kev_capture_pct": 77.78,
+      "exposure_kevs_captured": 18,
+      "exposure_kev_capture_pct": 100.0
+    },
+    {
+      "top_n": 75,
+      "cvss_kevs_captured": 18,
+      "cvss_kev_capture_pct": 100.0,
+      "exposure_kevs_captured": 18,
+      "exposure_kev_capture_pct": 100.0
+    }
+  ]
+}

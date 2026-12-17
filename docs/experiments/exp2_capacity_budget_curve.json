@@ -1,0 +1,60 @@
+{
+  "experiment": "exp2_capacity_budget_curve",
+  "curve": [
+    {
+      "sprint_capacity": 15,
+      "cvss_kevs_captured": 4,
+      "cvss_kev_capture_pct": 22.22,
+      "exposure_kevs_captured": 15,
+      "exposure_kev_capture_pct": 83.33,
+      "cvss_risk_mass_pct": 18.77,
+      "exposure_risk_mass_pct": 58.47,
+      "cvss_dev_sandbox_selected": 11,
+      "exposure_dev_sandbox_selected": 0
+    },
+    {
+      "sprint_capacity": 20,
+      "cvss_kevs_captured": 4,
+      "cvss_kev_capture_pct": 22.22,
+      "exposure_kevs_captured": 18,
+      "exposure_kev_capture_pct": 100.0,
+      "cvss_risk_mass_pct": 19.06,
+      "exposure_risk_mass_pct": 70.66,
+      "cvss_dev_sandbox_selected": 14,
+      "exposure_dev_sandbox_selected": 0
+    },
+    {
+      "sprint_capacity": 30,
+      "cvss_kevs_captured": 4,
+      "cvss_kev_capture_pct": 22.22,
+      "exposure_kevs_captured": 18,
+      "exposure_kev_capture_pct": 100.0,
+      "cvss_risk_mass_pct": 19.64,
+      "exposure_risk_mass_pct": 84.97,
+      "cvss_dev_sandbox_selected": 18,
+      "exposure_dev_sandbox_selected": 0
+    },
+    {
+      "sprint_capacity": 45,
+      "cvss_kevs_captured": 14,
+      "cvss_kev_capture_pct": 77.78,
+      "exposure_kevs_captured": 18,
+      "exposure_kev_capture_pct": 100.0,
+      "cvss_risk_mass_pct": 58.87,
+      "exposure_risk_mass_pct": 93.27,
+      "cvss_dev_sandbox_selected": 18,
+      "exposure_dev_sandbox_selected": 0
+    },
+    {
+      "sprint_capacity": 60,
+      "cvss_kevs_captured": 14,
+      "cvss_kev_capture_pct": 77.78,
+      "exposure_kevs_captured": 18,
+      "exposure_kev_capture_pct": 100.0,
+      "cvss_risk_mass_pct": 72.98,
+      "exposure_risk_mass_pct": 96.11,
+      "cvss_dev_sandbox_selected": 18,
+      "exposure_dev_sandbox_selected": 0
+    }
+  ]
+}
