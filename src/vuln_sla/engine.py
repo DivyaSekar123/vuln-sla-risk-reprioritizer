@@ -1,4 +1,4 @@
-"""Vulnerability SLA reprioritization engine comparing CVSS-only vs risk-weighted queues."""
+"""Vulnerability SLA reprioritization engine comparing CVSS-only vs exposure-weighted queues."""
 from __future__ import annotations
 
 from vuln_sla.config import VulnSLAPolicy
@@ -6,16 +6,30 @@ from vuln_sla.models import PrioritizationSummary, ScoredFinding, VulnFinding
 
 
 def compute_risk_score(finding: VulnFinding, policy: VulnSLAPolicy) -> float:
-    """Compute v0.1.0 risk score (initial CVSS * EPSS without exposure/criticality)."""
-    _ = policy
-    return round(finding.cvss_score * finding.epss_score, 4)
+    """Compute exposure-weighted risk score (fixes v0.1.0 CVSS * EPSS blind spot)."""
+    if not policy.use_exposure_weighting:
+        return round(finding.cvss_score * finding.epss_score, 4)
+
+    exposure_mult = (
+        policy.internet_facing_mult if finding.internet_facing else policy.internal_only_mult
+    )
+    crit_map = {
+        "ePHI": policy.ephi_mult,
+        "CDE": policy.cde_mult,
+        "INTERNAL": policy.internal_mult,
+    }
+    crit_mult = crit_map[finding.asset_criticality]
+    kev_mult = policy.kev_multiplier if finding.is_kev else 1.0
+    exploit_factor = 0.35 + (0.65 * finding.epss_score)
+    score = finding.cvss_score * exploit_factor * exposure_mult * crit_mult * kev_mult
+    return round(score, 4)
 
 
 def prioritize_findings(
     findings: list[VulnFinding],
     policy: VulnSLAPolicy,
 ) -> tuple[list[ScoredFinding], PrioritizationSummary]:
-    """Rank findings under CVSS-only baseline vs risk-weighted prioritization."""
+    """Rank findings under CVSS-only baseline vs exposure-weighted prioritization."""
     cvss_sorted = sorted(
         findings,
         key=lambda f: (-f.cvss_score, f.finding_id),
