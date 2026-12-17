@@ -1,0 +1,32 @@
+{
+  "replay_type": "real_captured_stdout",
+  "mp4": "docs/demo.mp4",
+  "gif": "docs/demo.gif",
+  "frame_count": 60,
+  "segments": [
+    {
+      "label": "1. Compare CVSS-only vs exposure-weighted Top-30 sprint queue across 120 findings",
+      "command": "python3 -m vuln_sla.cli prioritize --compare",
+      "exit_code": 0,
+      "duration_ms": 44.39
+    },
+    {
+      "label": "2. Enforce strict CI SLA gate (exits 1 when CVSS-only KEV capture falls below 95%)",
+      "command": "python3 -m vuln_sla.cli prioritize --compare --strict",
+      "exit_code": 1,
+      "duration_ms": 37.68
+    },
+    {
+      "label": "3. Inspect Top-15 exposure-weighted remediation queue (all Tier-1 internet KEVs)",
+      "command": "python3 -m vuln_sla.cli prioritize",
+      "exit_code": 0,
+      "duration_ms": 35.93
+    },
+    {
+      "label": "4. Check tighter Top-20 capacity budget",
+      "command": "python3 -m vuln_sla.cli prioritize --capacity 20 --compare",
+      "exit_code": 0,
+      "duration_ms": 36.56
+    }
+  ]
+}
