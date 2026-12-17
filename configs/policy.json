@@ -1,0 +1,17 @@
+{
+  "policy_version": "1.0.0",
+  "strict_mode": false,
+  "sprint_capacity": 30,
+  "min_kev_capture_rate_pct": 95.0,
+  "use_exposure_weighting": true,
+  "exposure_multipliers": {
+    "internet_facing": 1.8,
+    "internal_only": 0.45
+  },
+  "criticality_multipliers": {
+    "ePHI": 2.0,
+    "CDE": 1.75,
+    "INTERNAL": 0.4
+  },
+  "kev_multiplier": 1.85
+}
