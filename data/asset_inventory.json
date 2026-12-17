@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "assets": [
+    {
+      "asset_id": "ephi-portal-01",
+      "asset_criticality": "ePHI",
+      "internet_facing": true
+    },
+    {
+      "asset_id": "ephi-fhir-api",
+      "asset_criticality": "ePHI",
+      "internet_facing": true
+    },
+    {
+      "asset_id": "ephi-claims-gw",
+      "asset_criticality": "ePHI",
+      "internet_facing": true
+    },
+    {
+      "asset_id": "ephi-batch-int",
+      "asset_criticality": "ePHI",
+      "internet_facing": false
+    },
+    {
+      "asset_id": "cde-pay-edge",
+      "asset_criticality": "CDE",
+      "internet_facing": true
+    },
+    {
+      "asset_id": "cde-token-api",
+      "asset_criticality": "CDE",
+      "internet_facing": true
+    },
+    {
+      "asset_id": "cde-settle-int",
+      "asset_criticality": "CDE",
+      "internet_facing": false
+    },
+    {
+      "asset_id": "dev-sandbox-01",
+      "asset_criticality": "INTERNAL",
+      "internet_facing": false
+    },
+    {
+      "asset_id": "dev-sandbox-02",
+      "asset_criticality": "INTERNAL",
+      "internet_facing": false
+    },
+    {
+      "asset_id": "corp-wiki-int",
+      "asset_criticality": "INTERNAL",
+      "internet_facing": false
+    },
+    {
+      "asset_id": "qa-runner-01",
+      "asset_criticality": "INTERNAL",
+      "internet_facing": false
+    },
+    {
+      "asset_id": "stage-edge-01",
+      "asset_criticality": "INTERNAL",
+      "internet_facing": true
+    }
+  ]
+}
